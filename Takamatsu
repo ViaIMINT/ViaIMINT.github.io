@@ -845,6 +845,17 @@
         <div style="margin-top:8px;"><a id="mapGmaps" class="shop-btn blue" href="#" target="_blank" rel="noopener">📍 在 Google 地圖看當天路線</a></div>
         <p style="font-size:0.74rem; color: var(--text-muted); margin-top:8px;">示意圖：位置為概略、不依精確比例，實際路線請以 Google 地圖為準。曲線方向表示去程與回程。</p>
       </div>
+      <div class="book-card blue">
+        <div class="card-title"><span>🌧️ 雨天備案</span></div>
+        <ul class="check-list">
+          <li><b>12/23（三）</b>：取車後直接去飯店附近，停特約或あなぶきパーク瓦町第 2／第 5；先寄放行李，在瓦町 FLAG 等到 15:00 入住並休息，17:30 用餐、18:45 逛阿卡將 FLAG 店。</li>
+          <li><b>12/24（四）</b>：小雨只爬到大門（365 階），穿雨衣、防滑鞋、背巾加雨罩；大雨整段跳過。改去舊金毘羅大芝居（金丸座，9:00–17:00，成人 ¥500，現金），再去イオンモール綾川（兒童遊戲區 Skids Garden）與ゆめタウン高松；略過呆呆獸公園。</li>
+          <li><b>12/25（五）</b>：おか泉後略過丸龜城，改去 AEON TOWN 宇多津／西松屋 宇多津店周邊，再到イオンモール高松（モンベル買幼童雨具）。</li>
+          <li><b>12/26⇄12/27 對調</b>：12/25 晚與 12/27 06:30 前看預報；12/27 若下雨，高屋神社＋父母濱與 12/26 市區日對調（注意屋島週日 17:00 關閉）。</li>
+          <li>雨具清單：幼兒雨衣、推車雨罩、背巾雨罩、防水鞋套、備用衣褲。</li>
+        </ul>
+        <p style="font-size:0.74rem; color: var(--text-muted);">以上多為預估，營業時間請出發前再確認。</p>
+      </div>
       <div class="book-card yellow">
         <div class="card-title"><span>📅 公休與營業時間速查</span></div>
         <ul class="check-list">
@@ -857,6 +868,7 @@
           <li>BEAMS JAPAN 琴平：09:00–17:00，無特定閉館日</li>
           <li>モンベル 高松店：10:00–21:00</li>
           <li>ゆめタウン高松：9:30–21:30（部分店舖不同）</li>
+          <li>丸龜城天守：9:00–16:30（最晚入城 16:00），成人 ¥200、學齡前免費</li>
           <li>呆呆獸公園（ヤドン公園）：7:00–20:00，無休，免費；停車場 17 台</li>
           <li>讚岐兒童之國：原則週一休，12/25–1/7 冬休無休、9:00–17:00</li>
           <li>天空鳥居（高屋神社本宮）：林道封閉至 12/25；12/26 起週末假日 9:00–17:00 禁止一般車輛，只能搭接駁巴士（冬季 9:00–16:00，成人 ¥1,500，每位成人可帶 1 位學齡前兒童免費）</li>
@@ -1079,7 +1091,7 @@
           { time: "13:05", title: "機場內午餐", tag: "美食", memo: "取車前先吃飽，避免進市區才找店（幼童已空腹多時）", notes: "航廈不大，同班機旅客會集中用餐，入境後先去排隊\n幼童麵條請店家剪短或自備食物剪刀、高湯加熱水稀釋", mapQuery: "Takamatsu Airport" },
           { time: "13:40", title: "取車出發", tag: "自駕", memo: "1F TOYOTA 櫃台搭接駁車約 3 分鐘取車；導航直接設定「栗林公園 東門」", notes: "兒童座椅安裝請請店員一起確認（日本 6 歲未滿須使用兒童座椅）\n繞車一圈錄影存證車況\n確認 ETC 卡、油種（Regular 紅色油槍）\n8 人座車體大，起步先熟悉車寬與後視鏡", mapQuery: "TOYOTA Rent a Car Takamatsu Airport" },
           { time: "14:35", title: "栗林公園 散策", tag: "景點", drive: "🚗 機場 → 約 35 分", memo: "直接從機場過去，比先進飯店再折返省約 20 分。路線：東門 → 南湖偃月橋 → 掬月亭 → 北湖，約 1.5 小時", notes: "12 月開園 7:00–17:00（全年最短），北門關閉後只能走東門，建議 16:30 前出園\n門票成人 ¥500，學齡前兒童免費\n推車可進，但南側是石板路難推，備背巾較輕鬆\n公園可借輪椅與雨傘（免費），資料未見推車租借，原行程「東門借推車」請以現場為準\n飛來峰需爬階，帶幼童可略過\n行李留車內請勿外露、務必上鎖", mapQuery: "Ritsurin Garden East Gate Takamatsu" },
-          { time: "16:45", title: "KOKO HOTEL 入住", tag: "住宿", drive: "🚗 栗林公園 → 約 10 分", memo: "停特約停車場、卸行李、先讓幼兒休息", notes: "8 人座車高約 1.9–2 公尺，立體/機械式停車場常有限高，入庫前先向飯店確認可停哪一座\n停車折抵：出庫前先到櫃台蓋章（詳見航班住宿頁）", mapQuery: "KOKO HOTEL Takamatsu" },
+          { time: "16:45", title: "KOKO HOTEL 入住", tag: "住宿", drive: "🚗 栗林公園 → 約 10 分", memo: "停特約停車場、卸行李、先讓幼兒休息", notes: "停車場有尺寸限制：丸い亀さん 高 2.2 m・寬 1.7 m；瓦町 Grand Parking 長 5.5 m・寬 2.0 m；請先核對租借車款尺寸\n備案：あなぶきパーク瓦町第 2（步行約 10 秒）、第 5（約 30 秒），非特約、現場付款、飯店不開收據\n特約停車場須在退房前向櫃台買折扣券（詳見航班住宿頁）", mapQuery: "KOKO HOTEL Takamatsu" },
           { time: "17:30", title: "讚岐麵業 兵庫町本店", tag: "美食", drive: "🚶 飯店步行約 10 分", memo: "道地烏龍麵，榻榻米和室席位，高湯過水去鹹後分食幼童", notes: "營業時間與公休日未能在公開資料確認，請先查官網或來電\n熱湯小心燙傷，湯麵先放涼\n聖誕週用餐時段可能排隊", mapQuery: "Sanuki Mengyo Hyogomachi" },
           { time: "18:45", title: "阿卡將本舖 瓦町FLAG店", tag: "購物", drive: "🚶 步行約 10 分", memo: "瓦町 FLAG 5F 採買保暖發熱衣、副食品米餅與尿布", notes: "原資料營業至 20:00，請現場確認\n護照隨身帶，免稅規定以店內公告為準\n先買明天會用到的暖暖包、備用衣褲（Day 4 屋島、Day 5 父母濱與山上風大）", mapQuery: "Akachan Honpo KAWARAMACHI FLAG" }
         ]
@@ -1101,27 +1113,32 @@
       },
       3: {
         dateStr: "2026-12-25 (五)",
-        summary: "🚗 車程合計約 1.5～2 小時（宇多津來回約 80 分 + 前往モンベル高松店，時間依實際位置預估）。水族館、午餐、公園都在宇多津，彼此約 5 分鐘；公園後順路到モンベル，再回飯店午睡，晚餐步行抵達。",
+        summary: "🚗 車程合計約 2.5 小時（預估）：飯店⇄宇多津各約 40 分，宇多津→丸龜城→イオンモール高松（含モンベル）→飯店皆依導航。水族館、午餐、丸龜城在宇多津與丸龜；午後幼兒在車上補眠，晚餐與逛街都在イオンモール高松。丸龜城晴天才去。",
         events: [
           { time: "08:50", title: "出發前往宇多津", tag: "交通", drive: "🚗 約 40 分", memo: "走高松自動車道 + 一般道，目標 09:30 到水族館", notes: "設定停車場為導航終點（水族館停車場資料顯示約 223 台）\n幼童在車上先吃點心", mapQuery: "Shikoku Aquarium Utazu" },
           { time: "09:30", title: "四國水族館", tag: "親子", memo: "趁幼兒精神好先逛；低水槽平視水母與企鵝，約 2 小時", notes: "資料顯示約 9:00–18:00，最終入館為閉館前 30 分；冬季曾有維護休館，行前請查官網公告\n成人門票 ¥2,600；3 歲未滿免費\n海豚秀時間與哺乳室、推車租借資訊請看官網或入館公告\n館內外溫差大，穿脫方便的外套\n停車場約一次 ¥600（資料，可能調整）", mapQuery: "Shikoku Aquarium Utazu" },
           { time: "11:40", title: "Okasen（おか泉）烏龍", tag: "美食", drive: "🚗 約 5 分", memo: "宇多津名店，提早到避開午餐尖峰；大蝦天婦羅可分食", notes: "營業 11:00–19:00，週一週二公休（今天週五營業）\n原行程寫 10:30 到，但店 11:00 才開，已改 11:40\n停車場與座敷席資料未能確認，請先查地圖或來電\n天婦羅切小塊，幼童先吃白麵", mapQuery: "Okasen Udon Utazu" },
-          { time: "12:55", title: "宇多津臨海公園", tag: "放電", drive: "🚗 約 5 分", memo: "緊鄰水族館的海濱大草皮，遠眺瀨戶大橋，約 45 分", notes: "冬季海風強，帽子外套手套必備\n13:45 前離開，讓幼兒在回程車上睡午覺\n草皮濕冷時別讓幼童坐地", mapQuery: "Utazu Rinkai Park" },
-          { time: "13:45", title: "モンベル 高松店", tag: "購物", drive: "🚗 依導航（預估約 30～40 分，車上午睡）", memo: "宇多津公園後順路前往，補買幼童保暖衣物與防風小物（Day 4 屋島、Day 5 父母濱風大）", notes: "營業 10:00–21:00\n店址與停車場資訊我未能查證，請以導航與官網為準\n幼兒若在車上睡著，可由一位大人先留車上，另一位進店\n可先看幼童防風外套、手套、帽子與暖暖包", mapQuery: "Montbell Takamatsu" },
-          { time: "14:45", title: "返回飯店 午睡", tag: "休息", drive: "🚗 依導航（預估約 15 分）", memo: "幼兒車上睡，到飯店回房繼續午睡；大人也休息", notes: "車上睡著的幼兒抱進房間時動作輕，避免吵醒\n停車請依 Day 1 的特約停車場", mapQuery: "KOKO HOTEL Takamatsu" },
-          { time: "16:30", title: "丸龜町商店街 散步", tag: "逛街", drive: "🚶 步行約 10 分", memo: "有頂拱廊避冬風，地面平整適合推車，順路逛街補貨", notes: "聖誕節傍晚人潮多，推車注意讓行\n商店街內有餐廳與咖啡座，可讓幼兒喝點熱飲", mapQuery: "Marugamemachi Street Takamatsu" },
-          { time: "17:15", title: "Ito Loin（イトーロイン）燒肉", tag: "美食", drive: "🚶 步行約 5 分", memo: "高松市丸亀町 12-5，預約包廂（2～16 人），肉切小片拌飯給幼童", notes: "營業 17:00 起（週五），請提前預約並說明帶幼童\n未明確確認公休日，請再向店家確認\n燒肉煙味重，外套先放車上或用袋子裝\n肉要全熟、切小塊再給幼童", mapQuery: "Ito Loin Takamatsu Marugamemachi" }
+          { time: "13:00", title: "丸龜城（晴天才去）", tag: "景點", drive: "🚗 依導航（預估約 10～15 分）", memo: "午餐後前往；停資料館南側免費停車場，大手門 → 見返り坂 → 天守，約 1.5 小時。幼兒睡著就在車上睡、大人輪流上山，醒著就背巾走走", notes: "天守開放 9:00–16:30，最晚入城 16:00；成人 ¥200、學齡前兒童免費\n停車場：資料館南側約 50 台、市民廣場約 20 台，皆免費\n見返り坂是急坡，石階多，推車留在車上，改用背巾\n幼兒若睡著，請大人輪流看顧，不要把睡著的幼童單獨留在車上\n廁所與冬季路況官網未列，請先看丸龜市官網，進城前先上\n下雨或地面濕滑就取消（雨天改去 AEON TOWN）\n14:30 前下山", mapQuery: "Marugame Castle", loc: "MARU" },
+          { time: "14:35", title: "前往イオンモール高松（車上補眠）", tag: "交通", drive: "🚗 依導航（預估約 40 分）", memo: "モンベル高松店在イオンモール高松內，直接導航到商場；幼兒在車上補眠，大人輪流休息", notes: "上車前先換尿布、喝水\n行車時放遮光簾，保持安靜", mapQuery: "AEON MALL Takamatsu", loc: "" },
+          { time: "15:30", title: "モンベル 高松店（イオンモール高松內）", tag: "購物", drive: "🚗 抵達商場後步行", memo: "補買幼童保暖衣物與防風小物（Day 4 屋島、Day 5 父母濱風大）", notes: "位在イオンモール高松內，停車場與商場共用，營業時間請依館內公告（資料為 10:00–21:00）\n幼兒若仍在睡，由一位大人留車上、另一位進店，或把幼兒抱進館內再慢慢醒\n可先看幼童防風外套、手套、帽子與暖暖包\n逛完直接在館內用餐，不必另外移動", mapQuery: "AEON MALL Takamatsu Montbell", loc: "AEONT" },
+          { time: "16:30", title: "イオンモール高松 逛街", tag: "購物", memo: "高松市香西本町 1-1，モンベル之後在館內休息、逛街、讓幼兒活動", notes: "營業時間、哺乳室與停車場資訊我未能查證，請查官網或到服務台確認\n週五傍晚、聖誕節人潮較多\n晚餐時段可能排隊，先看美食區並確認有幼兒椅", mapQuery: "AEON MALL Takamatsu", loc: "AEONT" },
+          { time: "17:45", title: "イオンモール高松 晚餐", tag: "美食", memo: "館內餐廳用餐，取代原本的 Ito Loin", notes: "聖誕節晚餐時段人多，建議 17:30 前入座\n要求兒童椅或座敷，餐點切小塊、放涼\n部分餐廳 LO 較早，請先確認", mapQuery: "AEON MALL Takamatsu", loc: "AEONT" },
+          { time: "19:15", title: "返回飯店", tag: "交通", drive: "🚗 依導航（預估約 20～25 分）", memo: "回飯店休息，整理明天行李", notes: "夜間行車，幼兒可能睡著\n停車請依飯店停車場資訊", mapQuery: "KOKO HOTEL Takamatsu", loc: "HOTEL" }
         ]
       },
       4: {
         dateStr: "2026-12-26 (六)",
-        summary: "🚗 車程合計約 45 分（飯店⇄屋島各約 20 分），上午下午都在步行圈。屋島只跑一趟：週六やしまーる營業到 21:00，可看夕陽。わら家 因為會讓屋島多跑一趟，已從午餐移除（見航班住宿頁備註）。",
+        summary: "🚗 上午步行（美術館→午餐→高松站），14:50 休息後 15:00 開車：ヤマト福岡→バースデイ春日町→屋島，車程合計約 1.5 小時。時間偏緊，日落約 16:55，如延誤就先捨棄購物。屋島週六やしまーる營業到 21:00，可看夕陽。わら家 因為會讓屋島多跑一趟，已從午餐移除（見航班住宿頁備註）。",
         events: [
           { time: "10:00", title: "讚岐玩具美術館", tag: "室內", drive: "🚶 飯店步行約 10 分", memo: "高松市大工町 8-1，有 0～2 歲專用「赤ちゃん木育ひろば」，約 1.5 小時", notes: "開館 10:00–16:00（最終入館 15:30），每週四休館，12/29–1/3 休館（今天週六營業）\n成人約 ¥900、小學以下約 ¥700、6 個月未滿免費（資料，請以官網為準）\n需脫鞋，大人也要穿襪子\n週末與寒假可能有入場管制，出發前查官網\n小學生以下不可單獨入館", mapQuery: "Sanuki Toy Museum Takamatsu" },
-          { time: "11:45", title: "丸龜町周邊 午餐", tag: "美食", memo: "玩具美術館步行範圍內選烏龍或定食，吃完走商店街回飯店", notes: "週六中午商店街人多，11:45 前入座\n先在地圖選 2 間備案", mapQuery: "Marugamemachi Udon Takamatsu" },
-          { time: "13:00", title: "飯店午睡", tag: "休息", drive: "🚶 步行約 10 分", memo: "13:00–15:00 午睡，大人整理行李與保暖用品", notes: "15:10 要出發前往屋島，13:00 前務必躺下\n整理暖暖包、帽子手套", mapQuery: "KOKO HOTEL Takamatsu" },
-          { time: "15:10", title: "前往屋島山頂", tag: "交通", drive: "🚗 約 20 分", memo: "跟著導航上山，停車場在やしまーる西側", notes: "山路彎，幼童易暈車，上山前別吃太飽\n停車場到やしまーる步行約 550 公尺（資料），備背巾", mapQuery: "Yashimaru Takamatsu" },
-          { time: "15:40", title: "屋島山上交流拠點施設 やしまーる", tag: "夕陽", memo: "全景落地窗避風，欣賞瀨戶內海落日，日落約 16:55", notes: "營業 09:00–17:00（週五、週六 09:00–21:00）；週二休館\n室內可避風，室外展望台風大，帽子外套暖暖包\n廁所在主入口旁，先上再看夕陽\n看完夕陽就下山，不要等夜景（幼兒太晚）\n屋島寺與獅子之靈巖有階梯，有餘力再逛", mapQuery: "Yashimaru Takamatsu" },
+          { time: "11:30", title: "丸龜町或高松車站周邊 午餐", tag: "美食", memo: "玩具美術館結束後步行至丸龜町商店街用餐，或搭車／步行到高松車站一帶", notes: "週六中午人多，11:30 前入座，先在地圖選 2 間備案\n丸龜町商店街到高松車站約 1.2 公里，推車可走", mapQuery: "Takamatsu Station restaurants", loc: "STN" },
+          { time: "12:40", title: "高松アンパンマン列車ひろば", tag: "室內", memo: "JR 高松站周邊，看麵包超人列車與車站彩繪，幼兒大多會很開心，約 30 分鐘", notes: "地址：高松市浜ノ町 1-20（760-0011）\n⚠️ 開放時間未能查證，請出發前上官網確認\n車站人多，幼兒請牽好或使用背巾", mapQuery: "1-20 Hamanocho, Takamatsu, Kagawa 760-0011", loc: "STN" },
+          { time: "13:15", title: "四国ショップ88 伴手禮", tag: "購物", memo: "高松站一帶的四國物產店，採買香川／四國伴手禮，約 30 分鐘", notes: "地址：高松市サンポート 2-1（760-0019）\n⚠️ 營業時間未能查證，請先確認\n先買常溫、耐放品項；重物與易碎品下午要放車上，請預留空間\n要寄回去的大件可晚點在ヤマト買箱子打包", mapQuery: "2-1 Sunport, Takamatsu, Kagawa 760-0019", loc: "STN" },
+          { time: "13:50", title: "返回飯店休息", tag: "休息", drive: "🚶 步行約 20 分／可搭計程車", memo: "13:50–14:50 幼兒午睡，大人整理行李與暖暖包", notes: "14:50 準備出發，上車前先上廁所\n如幼兒已在車站附近睡著，可直接推車回飯店", mapQuery: "KOKO HOTEL Takamatsu", loc: "HOTEL" },
+          { time: "15:00", title: "出發：ヤマト運輸 高松福岡營業所", tag: "交通", drive: "🚗 約 10～15 分", memo: "購買 10 號紙箱（打包伴手禮、換洗衣物回台，視情況寄送）", notes: "地址：高松市福岡町 3-6-1（760-0066）\n⚠️ 營業時間與是否販售紙箱未能查證，請先到官網「營業所検索」或打電話確認\n若沒有賣，備案：到 ベビー・子供用品バースデイ 或 ホームセンター 找紙箱\n停留控制在 10 分鐘內", mapQuery: "3-chome-6-1 Fukuokacho, Takamatsu, Kagawa 760-0066", loc: "YAMA" },
+          { time: "15:20", title: "ベビー・子供用品 バースデイ 春日町店", tag: "購物", memo: "幼兒衣物、保暖用品與尿布，停留約 25 分鐘", notes: "地址：高松市春日町 1684-1（761-0101）\n⚠️ 營業時間未能查證，請以 Google 地圖／官網確認\n只買必需品，避免耽誤日落\n購物同時讓幼兒在車上休息", mapQuery: "1684-1 Kasugacho, Takamatsu, Kagawa 761-0101", loc: "BDAY" },
+          { time: "15:50", title: "前往屋島山頂", tag: "交通", drive: "🚗 約 20～25 分", memo: "跟著導航上山，停車場在やしまーる西側", notes: "山路彎，幼童易暈車，上山前別吃太飽\n停車場到やしまーる步行約 550 公尺（資料），備背巾\n⚠️ 若前面行程延誤，16:30 前仍未出發就放棄ベビー・子供用品店，優先看日落", mapQuery: "Yashimaru Takamatsu", loc: "YASH" },
+          { time: "16:15", title: "屋島山上交流拠點施設 やしまーる", tag: "夕陽", memo: "全景落地窗避風，欣賞瀨戶內海落日，日落約 16:55", notes: "營業 09:00–17:00（週五、週六 09:00–21:00）；週二休館\n室內可避風，室外展望台風大，帽子外套暖暖包\n廁所在主入口旁，先上再看夕陽\n看完夕陽就下山，不要等夜景（幼兒太晚）\n屋島寺與獅子之靈巖有階梯，有餘力再逛", mapQuery: "Yashimaru Takamatsu" },
           { time: "17:15", title: "下山回市區", tag: "交通", drive: "🚗 約 20 分", memo: "直接開去餐廳，行李不用回飯店", notes: "下山天已黑，山路慢開\n先打電話確認訂位", mapQuery: "Ikkaku Takamatsu" },
           { time: "17:45", title: "骨付鳥 一鶴 高松店", tag: "美食", memo: "香酥鮮嫩雛雞腿；幼兒點雞肉炊飯とりめし與清雞湯", notes: "週六晚上人多，務必先預約並指定 17:30–17:45\n烤雞要約 20 分鐘，先點炊飯與湯讓幼兒墊肚子\n招牌雞腿帶辣味調味（おやどり偏硬較辣、ひなどり較嫩），點餐時說明有幼童，請店家建議少辣或另點不辣的炊飯與湯\n雞骨小心，肉撕小塊", mapQuery: "Ikkaku Takamatsu" }
         ]
@@ -1160,7 +1177,7 @@
     };
 
     /* 儲存鍵改為 v3：舊版 v2 已存的行程不會覆蓋新行程 */
-    let schedules = JSON.parse(localStorage.getItem('shikoku_schedules_v6')) || defaultSchedules;
+    let schedules = JSON.parse(localStorage.getItem('shikoku_schedules_v11')) || defaultSchedules;
 
     /* 地圖位置 loc：預設行程依標題對應；舊資料沒有 loc 時自動補上 */
     const DEFAULT_LOC = {"1": {"抵達高松機場": "AIR", "機場內午餐": "AIR", "取車出發": "AIR", "栗林公園 散策": "RIT", "KOKO HOTEL 入住": "HOTEL", "讚岐麵業 兵庫町本店": "HOTEL", "阿卡將本舖 瓦町FLAG店": "HOTEL"}, "2": {}, "3": {"出發前往宇多津": "HOTEL", "四國水族館": "UTA", "Okasen（おか泉）烏龍": "UTA", "宇多津臨海公園": "UTA", "返回飯店 午睡": "HOTEL", "丸龜町商店街 散步": "HOTEL", "Ito Loin（イトーロイン）燒肉": "HOTEL", "モンベル 高松店": ""}, "4": {"讚岐玩具美術館": "HOTEL", "丸龜町周邊 午餐": "HOTEL", "飯店午睡": "HOTEL", "屋島山上交流拠點施設 やしまーる": "YASH", "骨付鳥 一鶴 高松店": "HOTEL"}, "5": {}, "6": {"退房出發": "HOTEL", "讚岐兒童之國": "KIDS", "機場旁加油站 滿油": "AIR", "TOYOTA 還車": "AIR", "高松機場 報到出境": "AIR", "搭機返台": "AIR"}};
@@ -1294,7 +1311,7 @@
       const t = schedules[currentDay].events[index].title;
       if (confirm(`確定要刪除「${t}」嗎？`)) {
         schedules[currentDay].events.splice(index, 1);
-        localStorage.setItem('shikoku_schedules_v6', JSON.stringify(schedules));
+        localStorage.setItem('shikoku_schedules_v11', JSON.stringify(schedules));
         renderDayTimeline(currentDay);
         refreshHome();
         closeEventModal();
@@ -1329,7 +1346,7 @@
 
       sortEvents(currentDay);
 
-      localStorage.setItem('shikoku_schedules_v6', JSON.stringify(schedules));
+      localStorage.setItem('shikoku_schedules_v11', JSON.stringify(schedules));
       renderDayTimeline(currentDay);
       refreshHome();
       closeEventModal();
@@ -1470,11 +1487,13 @@
     const extraTodos = [
       { id: 101, text: '12/27 前確認：觀音寺市官網的高屋神社接駁巴士時刻表，以及林道 豊中七宝山線是否已於 12/25 解除封閉', done: false },
       { id: 102, text: '查父母濱 12/27 退潮時間、風向與日落（氣象廳潮位／三豊市觀光交流局）', done: false },
-      { id: 103, text: '預約：12/25 Ito Loin 包廂、12/26 一鶴、12/27 海鮮鍋物（說明有幼童）', done: false },
+      { id: 103, text: '預約：12/26 一鶴、12/27 海鮮鍋物（說明有幼童）', done: false },
       { id: 104, text: '確認四國水族館冬季營業時間與維護休館、海豚秀時間', done: false },
       { id: 105, text: '確認 さぬきこどもの国 12/28 開園（冬休期間無休，官網再確認）', done: false },
-      { id: 106, text: '向 KOKO HOTEL 確認特約停車場可停 8 人座車（限高）', done: false },
+      { id: 106, text: '核對租借車款的長寬高，決定停特約（丸い亀さん 限寬 1.7 m／Grand Parking 限寬 2.0 m）或旁邊平面的あなぶきパーク瓦町第 2、第 5', done: false },
       { id: 108, text: '準備 6 張以上 ¥1,000 鈔票（接駁車票發券機）；12/27 07:50 出發、08:45 到觀音寺市觀光協會排隊買票', done: false },
+      { id: 109, text: '12/26 確認：高松アンパンマン列車ひろば、四国ショップ88、ヤマト高松福岡營業所（紙箱）、バースデイ春日町店的營業時間', done: false },
+      { id: 110, text: '雨具：幼兒雨衣、推車雨罩、背巾雨罩、防水鞋套、備用衣褲；12/25 晚與 12/27 06:30 前看預報決定 12/26⇄12/27 是否對調', done: false },
       { id: 107, text: '防寒備品：暖暖包、幼兒帽子手套、備用衣褲鞋襪（父母濱與屋島）', done: false }
     ];
     extraTodos.forEach(t => {
@@ -1548,7 +1567,7 @@
         badge: "5 晚連住",
         color: "yellow",
         mainInfo: "地址：〒760-0052 香川縣高松市瓦町 2-2-3 ｜ 電話：087-861-0017",
-        memo: "入住 15:00／退房 11:00。\n🍳 早餐：1F 餐廳和洋自助餐，每日 6:30–9:30（最後入場 9:00），每人 ¥1,500（含稅），有自助讚岐烏龍麵、讚岐關東煮、烤雞、和風小菜、熱壓三明治、甜點。\n♨️ 館內有大浴場與三溫暖，另有展望露台。\n👶 官網未列嬰兒床租借，可借兒童睡衣、尿布除臭袋、濕紙巾、嬰兒沐浴乳、拼接地墊（數量有限，請入住時詢問）。\n🚶 琴電瓦町站西口步行約 2 分鐘，下樓步行 3 分鐘即達瓦町 FLAG (阿卡將 5F)。\n🅿️ 飯店無自家停車場，特約：瓦町丸い亀さん (步行約 4 分，24H ¥1,200，325 台)、瓦町 Grand Parking (步行約 3 分，18H ¥1,000，34 台)，滿車時櫃台會介紹合作停車場；退房或出庫前請先至櫃台蓋章折抵。\n🧳 寄放行李僅限入住日與退房日。",
+        memo: "入住 15:00／退房 11:00。\n🍳 早餐：1F 餐廳和洋自助餐，每日 6:30–9:30（最後入場 9:00），每人 ¥1,500（含稅），有自助讚岐烏龍麵、讚岐關東煮、烤雞、和風小菜、熱壓三明治、甜點。\n♨️ 館內有大浴場與三溫暖，另有展望露台。\n👶 官網未列嬰兒床租借，可借兒童睡衣、尿布除臭袋、濕紙巾、嬰兒沐浴乳、拼接地墊（數量有限，請入住時詢問）。\n🚶 琴電瓦町站西口步行約 2 分鐘，下樓步行 3 分鐘即達瓦町 FLAG (阿卡將 5F)。\n🅿️ 飯店無自家停車場。\n【特約①】丸い亀さん（丸亀町營第 4 停車場，高松市亀井町 1-2，步行約 4 分，325 台）：24 小時券 ¥1,200，超時 ¥50/10 分，限高 2.2 m、限寬 1.7 m。\n【特約②】瓦町 Grand Parking（高松市瓦町 2-12-10，步行約 3 分，34 台）：18 小時券 ¥1,000，超時 ¥100/20 分，限長 5.5 m、限寬 2.0 m。\n特約停車場須在退房前到櫃台購買折扣券；使用折扣券期間不能出入庫。\n【提携外・平面，自行現場付款，飯店不開收據】\n③ あなぶきパーク瓦町第 2 パーキング（步行約 10 秒）：¥200/60 分，入庫起 12 小時最高 ¥1,000。\n④ あなぶきパーク瓦町第 5 ステーション（步行約 30 秒）：¥100/25 分，7:00–19:00 最高 ¥700、19:00–7:00 最高 ¥1,000。\n🧳 寄放行李僅限入住日與退房日。",
         mapQuery: "KOKO HOTEL Takamatsu"
       },
       {
@@ -1556,8 +1575,8 @@
         title: "🚗 8 人座車停車提醒",
         badge: "入庫前確認",
         color: "green",
-        mainInfo: "立體或機械式停車場常有限高，8 人座車高約 1.9–2 公尺",
-        memo: "入住時請飯店確認哪一座特約停車場可以停。Day 1 先到栗林公園再入住，行李會暫留車內，請上鎖並勿外露。",
+        mainInfo: "特約停車場有尺寸限制：丸い亀さん 高 2.2 m・寬 1.7 m，Grand Parking 長 5.5 m・寬 2.0 m",
+        memo: "8 人座休旅車多半寬度超過 1.7 m，可能進不了丸い亀さん，請向租車公司確認車款的長・寬・高再選停車場。備案是飯店旁的平面收費停車場「あなぶきパーク瓦町第 2 パーキング」（步行約 10 秒）與「第 5 ステーション」（步行約 30 秒），非特約、需自行付款、飯店不開收據；多晚連停的費用比特約高，建議估算後再決定。Day 1 先到栗林公園再入住，行李會暫留車內，請上鎖並勿外露。",
         mapQuery: "KOKO HOTEL Takamatsu"
       },
       {
@@ -1571,7 +1590,7 @@
       }
     ];
 
-    let flightHotelList = JSON.parse(localStorage.getItem('shikoku_flight_hotel_v3')) || defaultFlightHotel;
+    let flightHotelList = JSON.parse(localStorage.getItem('shikoku_flight_hotel_v4')) || defaultFlightHotel;
 
     function renderFlightHotelList() {
       const container = document.getElementById('flightHotelContainer');
@@ -1678,7 +1697,7 @@
         flightHotelList[index] = itemData;
       }
 
-      localStorage.setItem('shikoku_flight_hotel_v3', JSON.stringify(flightHotelList));
+      localStorage.setItem('shikoku_flight_hotel_v4', JSON.stringify(flightHotelList));
       renderFlightHotelList();
       closeFlightHotelModal();
     }
@@ -1688,7 +1707,7 @@
       if (index >= 0) {
         if (confirm('確定要刪除這張卡片嗎？')) {
           flightHotelList.splice(index, 1);
-          localStorage.setItem('shikoku_flight_hotel_v3', JSON.stringify(flightHotelList));
+          localStorage.setItem('shikoku_flight_hotel_v4', JSON.stringify(flightHotelList));
           renderFlightHotelList();
           closeFlightHotelModal();
         }
@@ -1989,7 +2008,7 @@
        首頁：各日摘要一覽 + 動線示意圖
        ============================================================ */
     const DAY_COLORS = { 1: '#E68574', 2: '#E8BE65', 3: '#5FA3C0', 4: '#7FA866', 5: '#A07BB8', 6: '#8C6A5A' };
-    const DAY_DRIVE = { 1: '車程約 45 分', 2: '車程約 1 小時 50 分（含呆呆獸公園）', 3: '車程約 1.5～2 小時', 4: '車程約 45 分', 5: '車程約 3 小時（最遠）', 6: '車程約 50 分' };
+    const DAY_DRIVE = { 1: '車程約 45 分', 2: '車程約 1 小時 50 分（含呆呆獸公園）', 3: '車程約 2.5 小時（預估）', 4: '車程約 1.5 小時（預估）', 5: '車程約 3 小時（最遠）', 6: '車程約 50 分' };
     const SKIP_TAGS = ['交通', '休息', '退房', '加油', '還車'];
 
     const MAP = { W: 600, H: 420, lon0: 133.58, lon1: 134.18, lat0: 34.42, lat1: 34.08 };
@@ -2003,6 +2022,11 @@
       KOTO:  { n: '琴平',          lon: 133.822, lat: 34.189, dx: 9,   dy: 4,  a: 'start', q: 'Kotohira-gu Shrine Kotohira' },
       TAKA:  { n: '高屋神社',      lon: 133.695, lat: 34.150, dx: 9,   dy: 16, a: 'start', q: 'Takaya Shrine Hongu Kanonji' },
       YADON: { n: '呆呆獸公園', lon: 133.955, lat: 34.272, dx: 0, dy: -10, a: 'middle', q: 'Hidamari Park Ayagawa Yadon Park' },
+      STN:   { n: '高松站', lon: 134.047, lat: 34.350, dx: 0, dy: -10, a: 'middle', q: '1-20 Hamanocho, Takamatsu' },
+      YAMA:  { n: 'ヤマト福岡', lon: 134.048, lat: 34.318, dx: 9, dy: 4, a: 'start', q: 'Yamato Transport Takamatsu Fukuoka' },
+      BDAY:  { n: 'バースデイ春日', lon: 134.100, lat: 34.335, dx: 9, dy: 14, a: 'start', q: 'Birthday Kasugacho Takamatsu' },
+      MARU:  { n: '丸龜城', lon: 133.797, lat: 34.290, dx: -9, dy: 4, a: 'end', q: 'Marugame Castle' },
+      AEONT: { n: 'イオンモール高松', lon: 133.995, lat: 34.348, dx: -9, dy: -8, a: 'end', q: 'AEON MALL Takamatsu' },
       YUME:  { n: 'ゆめタウン高松', lon: 134.035, lat: 34.299, dx: -9, dy: 4, a: 'end', q: 'Yume Town Takamatsu' },
       KANO:  { n: '觀音寺・琴彈公園', lon: 133.660, lat: 34.127, dx: 9, dy: 4, a: 'start', q: 'Kotohiki Park Kanonji' },
       CHI:   { n: '父母濱',        lon: 133.648, lat: 34.212, dx: -9,  dy: 4,  a: 'start', q: 'Chichibugahama Beach Mitoyo' }
@@ -2010,8 +2034,8 @@
     const ROUTES = {
       1: ['AIR', 'RIT', 'HOTEL'],
       2: ['HOTEL', 'KOTO', 'YADON', 'YUME', 'HOTEL'],
-      3: ['HOTEL', 'UTA', 'HOTEL'],
-      4: ['HOTEL', 'YASH', 'HOTEL'],
+      3: ['HOTEL', 'UTA', 'MARU', 'AEONT', 'HOTEL'],
+      4: ['HOTEL', 'STN', 'HOTEL', 'YAMA', 'BDAY', 'YASH', 'HOTEL'],
       5: ['HOTEL', 'KANO', 'TAKA', 'KANO', 'CHI', 'HOTEL'],
       6: ['HOTEL', 'KIDS', 'AIR']
     };
